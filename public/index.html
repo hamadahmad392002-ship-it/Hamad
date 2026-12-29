@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chai Ghar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Chai Ghar</h1><p>Chai ke saath ki cheezein, ghar tak.</p></header>
+<main>
+  <section id="products">Loading...</section>
+  <aside>
+    <h2>Aap ka cart</h2>
+    <ul id="cart"></ul>
+    <p id="total"></p>
+    <button id="checkout">Checkout</button>
+    <form id="form" hidden>
+      <input name="name" placeholder="Poora naam" required>
+      <input name="phone" type="tel" placeholder="03001234567" required>
+      <input name="email" type="email" placeholder="Email (optional)">
+      <input name="address" placeholder="Address" required>
+      <button>Order place karein (COD)</button>
+    </form>
+    <p id="msg" role="status"></p>
+  </aside>
+</main>
+<footer>Ye website ads ki performance naapne ke liye Meta Pixel aur cookies use karti hai.</footer>
+<script src="app.js"></script>
+</body>
+</html>
