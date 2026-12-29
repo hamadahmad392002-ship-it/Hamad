@@ -39,7 +39,7 @@ function render() {
 async function start() {
   const config = await (await fetch("/api/config")).json();
   products = config.products;
-  if (config.pixelId) loadPixel(config.pixelId);
+
   $("#products").innerHTML = products.map(p => `<article><div class="icon">${p.icon}</div>
     <h3>${p.name}</h3><p>Rs ${p.price}</p>
     <button data-view="${p.id}">Details dekhein</button>
